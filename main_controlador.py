@@ -59,7 +59,6 @@ tts.Model.FaultSettings.f2.EnableSignal = False  # perda de efetividade em Kp2
 idx2 = np.arange(-3 * quarter, 1 * quarter)
 f2 = 1 / (1 + np.exp(-(1 / time[quarter]) * idx2))
 f2 = np.pad(f2, (0, max(0, N - len(f2))), mode='edge')[:N]
-# ======================================================================
 
 rng = np.random.default_rng(42)
 
