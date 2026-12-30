@@ -22,10 +22,9 @@ tts.Model.PhysicalParam.CorrectionTerm = 1
 tts.Model.PhysicalParam.GravityConstant = 981
 tts.Model.PhysicalParam.PumpMinFlow = 0
 tts.Model.PhysicalParam.PumpMaxFlow = 120
-tts.Model.InitialCondition = [10, 10, 8]  # igual ao pidLevelControl_test.m do Arllem
+tts.Model.InitialCondition = [10, 10, 8]  
 
-# ---- Controlador PID de nivel (pid_level_control, do Arllem) ----
-# Valvulas Kp1/Kp2 sempre abertas: quem manda e a vazao Qp1/Qp2 do PID.
+
 tts.Model.ValveSettings.Kp1.OperationMode = 'Open'
 tts.Model.ValveSettings.Kp1.EnableControl = False
 tts.Model.ValveSettings.Kp2.OperationMode = 'Open'
